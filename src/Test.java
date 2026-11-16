@@ -54,6 +54,7 @@ public class Test {
         VectorSet.main(args);
         TreeSet.main(args);
         HashSet.main(args);
+        HashMap.main(args);
         
         return true;
     }
