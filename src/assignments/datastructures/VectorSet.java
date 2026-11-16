@@ -89,7 +89,7 @@ public class VectorSet<T> implements Set<T> {
         System.out.println("VectorSet passes all tests without errors.");
 
         // Fill an array with random numbers
-        /*for (int N = 1000000; N <= 100000000; N += 24750000) {
+        /*for (int N = 100000; N < 1000000; N += 100000) {
             VectorSet<Integer> set = new VectorSet<>();
 
             while (set.length() < N) {

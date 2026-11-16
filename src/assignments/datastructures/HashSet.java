@@ -164,7 +164,7 @@ public class HashSet<T> implements Set<T> {
         System.out.println("HashSet passes all tests without errors.");
 
         // Fill an array with random numbers
-        /*for (int N = 1000000; N <= 100000000; N += 24750000) {
+        /*for (int N = 1000000; N < 100000000; N += 24750000) {
             HashSet<Integer> set = new HashSet<>();
 
             while (set.length() < N) {
