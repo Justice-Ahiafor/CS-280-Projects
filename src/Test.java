@@ -1,3 +1,4 @@
+import assignments.algorithms.GraphRepresentations;
 import assignments.datastructures.*;
 import assignments.sorting.*;
 
@@ -55,6 +56,9 @@ public class Test {
         TreeSet.main(args);
         HashSet.main(args);
         HashMap.main(args);
+
+        // Test graphs algorithms.
+        // GraphRepresentations.main(args);
         
         return true;
     }
