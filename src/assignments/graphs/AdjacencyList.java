@@ -52,7 +52,7 @@ public class AdjacencyList {
      * 
      * Each vertex is represented by an integer.
      * 
-     * @return Set<Integer>
+     * @return A Set of Integer
      */
     public Set<Integer> getVertices() {
         // TODO implement this method
@@ -65,7 +65,7 @@ public class AdjacencyList {
 
     /**
      * Return a set of Edges in this graph.
-     * @return Set<Edge>
+     * @return A Set of Edge
      */
     public Set<Edge> getEdges() {
         // TODO implement this method
