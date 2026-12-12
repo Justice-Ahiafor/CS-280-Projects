@@ -1,3 +1,15 @@
+// 7 Wonders of the World
+    "Great Wall of China", "Petra", "Collosseum", "Chichen Itza", "Machu Picchu", "Taj Mahal", "Christ the Redeemer"
+
+// Distance between the 7 Wonders of the World
+    {0, 7184, 8098, 12738, 16855, 3816, 17301},
+    {7184, 0, 2418, 11771, 12454, 4143, 10266},
+    {8098, 2418, 0, 9355, 10578, 6073, 9203},
+    {12738, 11771, 9355, 0, 4151, 14502, 6908},
+    {16855, 12454, 10578, 4151, 0, 16586, 3279},
+    {3816, 4143, 6073, 14502, 16586, 0, 14132},
+    {17301, 10266, 9203, 6908, 3279, 14132, 0}
+
 // ==================== RANDOM COUNTRIES (50 countries) ====================
     "Slovakia", "Chile", "Argentina", "Turkey", "India",
     "Guatemala", "Germany", "Costa Rica", "Vietnam", "Canada",
