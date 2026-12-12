@@ -16,7 +16,7 @@ jobs:
       - name: Clone this repository to GitHub's virtual machine.
         uses: actions/checkout@v6
       - name: Build the javadocs on GitHub's virtual machine.
-        run: javadoc -d docs -cp lib/* -sourcepath src -subpackages assignments
+        run: javadoc -d docs -cp "lib/*" -sourcepath src -subpackages assignments
       - name: Deploy the docs directory on GitHub's virtual machine to this repository's gh-pages branch.
         uses: JamesIves/github-pages-deploy-action@v4
         with:
@@ -34,4 +34,4 @@ jobs:
       - name: Clone this repository to GitHub's virtual machine.
         uses: actions/checkout@v6
       - name: Run the project's Test.java file.
-        run: java -cp lib/* -ea src/Test.java
+        run: java -cp "lib/*" -ea src/Test.java
